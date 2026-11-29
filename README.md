@@ -1,6 +1,6 @@
-# Calculadora EcoTrip
+﻿# Calculadora EcoTrip
 
-[![Live Demo](https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f?style=flat-square&logo=github)](https://celina3011.github.io/calculadora-ecotrip/)
+[![Live Demo](https://img.shields.io/badge/demo-GitHub%20Pages-2ea44f?style=flat-square&logo=github)](https://celina-vieira-silva.github.io/calculadora-ecotrip/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#arquitetura-e-decisões-técnicas)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-blue?style=flat-square)](#arquitetura-e-decisões-técnicas)
 [![Accessibility](https://img.shields.io/badge/a11y-ARIA%20Live-informational?style=flat-square)](#funcionalidades)
@@ -8,7 +8,7 @@
 
 Aplicação web responsiva e acessível em **JavaScript puro (ES6+)** para simulação de pegada de carbono (emissões de $\text{CO}_2$) em deslocamentos urbanos e intermunicipais, considerando distância, ida e volta, modal de transporte, perfil de tráfego e divisão por ocupantes.
 
-- **Demonstração ao vivo:** [celina3011.github.io/calculadora-ecotrip](https://celina3011.github.io/calculadora-ecotrip/)
+- **Demonstração ao vivo:** [celina-vieira-silva.github.io/calculadora-ecotrip](https://celina-vieira-silva.github.io/calculadora-ecotrip/)
 
 ---
 
@@ -66,7 +66,7 @@ calculadora-ecotrip/
 ## Como Executar Localmente
 
 ```bash
-git clone https://github.com/Celina3011/calculadora-ecotrip.git
+git clone https://github.com/celina-vieira-silva/calculadora-ecotrip.git
 cd calculadora-ecotrip
 ```
 
